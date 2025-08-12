@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashik — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">Ashik</a>
+
+    <i class='bx bx-menu' id="menu-icon" aria-hidden="true"></i>
+
+    <nav class="navbar" aria-label="Primary">
+      <a href="#home" class="active">home</a>
+      <a href="#about">about</a>
+      <a href="#services">services</a>
+      <a href="#portfolio">portfolio</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home" aria-labelledby="home-heading">
+    <div class="home-content">
+      <h3 id="home-heading">Hello, I'm</h3>
+      <h1>Ashik</h1>
+      <h3>And I'm a <span class="multiple-text"></span></h3>
+      <p>I build responsive, secure, and modern front-end experiences for clients.</p>
+
+      <div class="actions">
+        <a href="#" class="btn btn-primary">Download CV</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
+      </div>
+
+      <div class="social-media" aria-hidden="false">
+        <a href="https://www.facebook.com/ashikur.rahman.180" target="_blank" rel="noopener"><i class='bx bxl-facebook'></i></a>
+        <a href="https://www.instagram.com/ashikur_rahman_" target="_blank" rel="noopener"><i class='bx bxl-instagram'></i></a>
+        <a href="https://www.linkedin.com/in/ashikur-rahman-8b8b20200/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com/ashikur-rahman" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <img src="images/ashik-2.png" alt="Ashik portrait">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="about-img">
+      <img src="images/ashik-2.png" alt="Ashik profile">
+    </div>
+    <div class="about-content">
+      <h2 class="heading" id="about-heading">About <span>Me</span></h2>
+      <h3>Front End Developer</h3>
+      <p>I make responsive, accessible, and pixel-perfect websites. Modern CSS, JS, and a good eye for design are my tools.</p>
+      <a href="#portfolio" class="btn btn-primary">See My Work</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services" aria-labelledby="services-heading">
+    <h2 class="heading" id="services-heading">Our <span>Services</span></h2>
+    <div class="services-container">
+      <div class="services-box">
+        <i class='bx bx-code-alt'></i>
+        <h3>Web Development</h3>
+        <p>Frontend-first, performance-minded websites built with modern tooling.</p>
+        <a href="#contact" class="btn btn-outline">Read More</a>
+      </div>
+      <div class="services-box">
+        <i class='bx bx-paint'></i>
+        <h3>UI/UX Design</h3>
+        <p>User-centered interfaces with clean visuals and smooth interactions.</p>
+        <a href="#contact" class="btn btn-outline">Read More</a>
+      </div>
+      <div class="services-box">
+        <i class='bx bx-server'></i>
+        <h3>Backend Support</h3>
+        <p>APIs, integrations, and deployment support for full stack delivery.</p>
+        <a href="#contact" class="btn btn-outline">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
+    <h2 class="heading" id="portfolio-heading">Latest <span>Projects</span></h2>
+    <div class="portfolio-container">
+      <div class="portfolio-box" tabindex="0">
+        <img src="images/weather.png" alt="Weather app screenshot">
+        <div class="portfolio-layer">
+          <h4>Weather App</h4>
+          <p>API-driven, responsive weather UI with animations.</p>
+          <a href="#" aria-label="Open project"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box" tabindex="0">
+        <img src="images/to-do-list.png" alt="Project screenshot">
+        <div class="portfolio-layer">
+          <h4>To-Do List</h4>
+          <p>Drag-and-drop, responsive, and accessible to-do list.</p>
+          <a href="#" aria-label="Open project"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+
+      <div class="portfolio-box" tabindex="0">
+        <img src="images/qr-code-genarator.png" alt="Project screenshot">
+        <div class="portfolio-layer">
+          <h4>QR Code Generator</h4>
+          <p>
+            Dynamic QR code generator with dark mode support.
+
+          </p>
+          <a href="#" aria-label="Open project"><i class='bx bx-link-external'></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-heading">
+    <h2 class="heading" id="contact-heading">Contact <span>Me!</span></h2>
+    <form class="contact-form" action="#" method="post" novalidate>
+      <div class="input-box">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="input-box">
+        <input type="tel" name="phone" placeholder="Mobile Number">
+        <input type="text" name="subject" placeholder="Subject">
+      </div>
+
+      <textarea name="message" cols="30" rows="8" placeholder="Your Message"></textarea>
+      <input type="submit" value="Send Message" class="btn btn-primary">
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-text">
+      <p>Copyright &copy; <span id="year">2023</span> Ashik | All Rights Reserved.</p>
+    </div>
+    <div class="footer-iconTop">
+      <a href="#home" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+  </footer>
+
+  <!-- External libraries (CDN) -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="app.js"></script>
+</body>
+</html>
