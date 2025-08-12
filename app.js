@@ -106,4 +106,40 @@ if (contactForm) {
         submitBtn.disabled = false;
       });
   });
+
 }
+// =========== portfolio filters ==============
+// Portfolio Filter Logic
+document.addEventListener("DOMContentLoaded", () => {
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const boxes = document.querySelectorAll('.portfolio-box');
+
+  function setActive(btn) {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  function filterProjects(category) {
+    boxes.forEach(box => {
+      const match = category === 'all' || box.dataset.category === category;
+      if (match) {
+        box.style.display = 'block';
+        box.classList.remove('hide-anim');
+        box.classList.add('show-anim');
+      } else {
+        box.classList.remove('show-anim');
+        box.classList.add('hide-anim');
+        setTimeout(() => box.style.display = 'none', 300);
+      }
+    });
+  }
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      setActive(btn);
+      filterProjects(btn.dataset.filter);
+    });
+  });
+
+  filterProjects('all'); // show all by default
+});
