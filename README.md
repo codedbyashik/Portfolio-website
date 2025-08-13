@@ -20,7 +20,11 @@ The website is built with **HTML**, **CSS**, and **JavaScript**, featuring smoot
 - [ScrollReveal.js](https://scrollrevealjs.org/)  
 - [Typed.js](https://mattboldt.com/demos/typed-js/)  
 - [VanillaTilt.js](https://micku7zu.github.io/vanilla-tilt.js/)  
-- [EmailJS](https://www.emailjs.com/)  
+- [EmailJS](https://www.emailjs.com/)
+
+  ## Live Demo
+
+  - Vew to live demo:(https://portfolio-website-eight-opal-86.vercel.app/ )
 
 ## How to Use
 
